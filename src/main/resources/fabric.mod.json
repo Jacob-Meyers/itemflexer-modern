@@ -1,20 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "itemflexer",
+  "id": "itemflexermodern",
   "version": "${version}",
   "name": "ItemFlexer",
-  "description": "Lets you flex your items in chat",
-  "authors": [
-    "SilverAndro"
-  ],
-  "contact": {
-    "sources": "https://github.com/SilverAndro/itemflexer"
-  },
+  "description": "",
+  "authors": [],
+  "contact": {},
   "license": "MIT",
-  "icon": "assets/itemflexer/icon.png",
+  "icon": "assets/itemflexermodern/icon.png",
   "entrypoints": {
     "main": [
-      "dev.silverandro.itemflexer.ItemFlexer"
+      "mc.itemflexermodern.ItemFlexer"
     ]
+  },
+  "mixins": [
+    "itemflexermodern.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "fabric-api": "*"
   }
 }
